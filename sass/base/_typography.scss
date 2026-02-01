@@ -1,0 +1,110 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+/* Tipografía global */
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #111; /* Color de texto general */
+  margin: 0;
+  
+}
+
+/* Encabezados */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700; /* Negrita */
+  line-height: 1.2;
+  color: #111;
+}
+
+h1,h2{
+  margin: 0 0 2rem 0; /* Margen inferior uniforme */
+}
+h3{
+margin: 0 0 1rem 0; /* Margen inferior uniforme */
+}
+
+/* Tamaños de los encabezados */
+h1 { font-size: clamp(1.8rem,calc(2vw + 1rem),5rem) } /* ~40px */
+h2 { font-size: clamp(1rem,calc(1vw + 1rem),5rem); 
+    position:relative;
+    display: inline;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+
+}
+h2::after{
+  z-index: 2;
+    content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  
+  width: 0%; /* empieza en 0 */
+  height: 3px; /* grosor del borde */
+  
+  /* borde con gradiente */
+  background: linear-gradient(
+    90deg,
+    #d9f99d 0%,
+    #a7f3d0 40%,
+    #7dd3fc 100%
+  );
+  animation: animarBordeInferior 3s ease-in-out forwards;
+}
+@keyframes animarBordeInferior {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+    
+    
+h3 { font-size: clamp(0.5rem,calc(0.5vw + 1rem),5rem) }
+h4 { font-size: 1.5rem; } /* ~24px */
+h5 { font-size: 1.25rem; }/* ~20px */
+h6 { font-size: 1rem; }   /* ~16px */
+
+/* Párrafos */
+p {
+  font-size: clamp(1rem, 1.2vw, 1.25rem);
+  
+  margin: 1rem 0.5rem 1rem 1rem;
+  
+}
+
+/* Listas */
+ul, ol {
+  margin: 0 0 0 0; /* Sangría de lista */
+  
+}
+
+li {
+  margin: 0 0; /* Separación entre items */
+  
+}
+
+/* Enlaces */
+a {
+  color: #1d4ed8; /* Azul moderno */
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Bloques de código o pre */
+pre, code {
+  font-family: 'Fira Code', monospace; /* Para código */
+  font-size: 0.9rem;
+  background-color: #f5f5f5;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}

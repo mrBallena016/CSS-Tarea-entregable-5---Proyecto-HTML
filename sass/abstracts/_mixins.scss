@@ -1,0 +1,65 @@
+@use '../abstracts/variables' as *;
+@use "sass:list";
+@mixin breakpoint($bp) {
+  @if $bp == tablet {
+    @media (min-width: $bp-tablet) {
+      @content;
+    }
+  }
+  @if $bp == tablethorizontal {
+    @media (min-width: $bp-tablet-horizontal) {
+      @content;
+    }
+  }
+  @if $bp == desktop {
+    @media (min-width: $bp-desktop) {
+      @content;
+    }
+  }
+  @if $bp == desktopxl {
+    @media (min-width: $bp-desktop-xl) {
+     @content;
+    }
+  }
+}
+  
+@mixin boton-estilo($Color_de_botones, $Color_de_botones_texto) {
+  display: inline-block;
+  padding: 0.2em 0.2em;
+  margin: 0.6em 0.2em;
+  border-radius: 6px;
+  background: $Color_de_botones;
+  color: $Color_de_botones_texto;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+
+  &:hover {
+    background-color: black;
+    .gradient-text {
+    background: linear-gradient(
+       90deg,
+     #d9f99d 0%,
+     #a7f3d0 40%,
+       #7dd3fc 100%
+                        );
+                        -webkit-background-clip: text;
+                        background-clip: text;
+                        color: transparent;
+                        font-weight: bold;
+                        text-decoration: none;
+                        }
+  }
+}
+
+
+
+
+
+
+@mixin reset-list(){
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

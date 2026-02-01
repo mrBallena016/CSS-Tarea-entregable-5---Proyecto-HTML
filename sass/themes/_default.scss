@@ -1,0 +1,119 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+
+html{
+  
+}
+
+body{ 
+  background-color: rgba($Color_de_fondo,0.15);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .container-inner{
+    width: 375px;
+    height:4179px;
+    font-family: $primary-font;
+    padding: $padding-movil;
+    h1{
+      color:$t-tile;
+      font-size:$t-h1-m;
+    }
+    h2{
+      color:$t-tile;
+      font-size:$t-h2-m;
+    }
+    h3{
+      font-size: $t-M;
+      color:$t-tile;
+    }
+    h4{
+      font-size: $t-h4-m;
+      color:$t-subtile;
+    }
+    p{
+      color:$t-subtile;
+      font-size:$s-Medium
+    }
+    a{
+      font-size: $s-Medium;
+    }
+    @include breakpoint(tablet){
+      width: 768px;
+      height:2850px;
+      padding: $padding-tablet;
+        h1{
+        font-size:$t-h1-m-t;
+        }
+        h2{
+          font-size:$t-L;
+        }
+        h3{
+          font-size: $t-M;
+        }
+        h4{
+          font-size: $t-h4-m;
+        }
+        p{
+          font-size:$t-h4-m
+        }
+        a{
+          font-size: $s-Medium;
+        }
+
+    }
+        @include breakpoint(desktop){
+          width: 1440px;
+          height:3197px;
+      padding: $padding-desktop;
+      h1{
+        font-size:$t-XL;
+        }
+        h2{
+          font-size:$t-L;
+        }
+        h3{
+          font-size: $t-M;
+        }
+        h4{
+          font-size: $t-h4-m;
+        }
+        p{
+          font-size:$t-h4-m
+        }
+        a{
+          font-size: $s-Medium;
+        }
+
+    }
+
+        @include breakpoint(desktopxl){
+      padding: $padding-desktop-active;
+
+    }
+
+  }}

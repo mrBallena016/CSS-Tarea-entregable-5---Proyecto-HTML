@@ -1,0 +1,50 @@
+$bp-tablet:768px;
+$bp-tablet-horizontal:1024px;
+$bp-desktop: 1200px;
+$bp-desktop-xl:1440px;
+
+$padding-movil: 0 16px;
+$padding-tablet: 0 32px;
+$padding-desktop: 0 165px;
+$padding-desktop-active: 0 165px;
+
+
+
+
+
+
+$primary-font:"Space Grotesk", sans-serif;
+
+$t-XL:88px;
+$t-L:48px;
+$t-M:24px;
+$t-Medium:18px;
+$s-XL:88px;
+$s-L:48px;
+$s-M:24px;
+$s-Medium:16px;
+
+$t-h1-m-t:72px;
+$t-h1-m:40px;
+$t-h2-m:32px;
+$t-h4-m:18px;
+
+
+//Colors
+$bg-c-body:#151515;
+$c-animation:#4EE1A0;
+$bg-c-footer:#242424;
+$t-tile:#FFFFFF;
+$t-subtile:#d9d9d9;
+
+$Color_de_fondo:#909090;
+$Color_de_header:#303030;
+
+$Color_de_botones:linear-gradient(
+        90deg,
+        #d9f99d 0%,
+        #a7f3d0 40%,
+        #7dd3fc 100%
+        );
+
+$Color_de_botones_texto:black;

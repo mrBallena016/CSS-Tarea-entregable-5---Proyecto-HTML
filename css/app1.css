@@ -1,0 +1,259 @@
+@import url(https://fonts.googleapis.com/css?family=Roboto:400,700);
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body .maps {
+  position: relative;
+  width: 375px;
+  height: 550px;
+}
+@media (min-width: 768px) {
+  body .maps {
+    width: 768px;
+    height: 600px;
+  }
+  body .maps .location {
+    left: 39px;
+  }
+}
+@media (min-width: 1200px) {
+  body .maps {
+    width: 1440px;
+    height: 685px;
+  }
+  body .maps .location {
+    left: 156px;
+  }
+}
+body .maps .location {
+  position: absolute;
+  width: 260px;
+  height: 72px;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+body .maps .location .letter {
+  position: relative;
+  height: 100%;
+  width: 204px;
+  background-color: #151515;
+  padding-top: 24px;
+  overflow: hidden;
+}
+body .maps .location .letter a {
+  color: #F5F5F5;
+  text-decoration: none;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: auto;
+  z-index: 1;
+  position: relative;
+  letter-spacing: 3.64px;
+  transition: color 0.3s;
+}
+body .maps .location .letter::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #D5966C;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s ease-in-out;
+  z-index: 1;
+}
+body .maps .location .arrow {
+  height: 100%;
+  width: 56px;
+  background-color: #D5966C;
+  background-image: url(../img/arrowsvg.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 15px;
+  transform: scaleX(-1);
+  transition: background-color 0.3s 0.3s;
+}
+body .maps .location:hover .letter::before {
+  transform: scaleX(1);
+}
+body .maps .location:hover a {
+  color: #000;
+}
+body .maps .location:hover .arrow {
+  background-color: #000;
+}
+body .maps iframe {
+  width: 100%;
+  height: 100%;
+}
+body .container {
+  margin-bottom: 120px;
+  width: 375px;
+  height: 829px;
+}
+body .container .description {
+  padding-top: 48px;
+  height: 829px;
+  padding-left: 16px;
+  padding-right: 16px;
+  width: 100%;
+  height: 493px;
+  background-color: #151515;
+}
+body .container .description h1 {
+  color: #F5F5F5;
+  margin-bottom: 48px;
+  font-size: 50px;
+}
+body .container .description h2 {
+  font-family: "Big Shoulders", sans-serif;
+  color: #D5966C;
+  font-size: 32px;
+  line-height: 32px;
+  margin-bottom: 20px;
+}
+body .container .description p {
+  color: white;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 100;
+}
+body .container .description .direction {
+  margin-bottom: 20px;
+}
+@media (min-width: 768px) {
+  body .container {
+    width: 768px;
+    height: 600px;
+  }
+  body .container .description {
+    padding-top: 88px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 80px;
+    display: flex;
+    gap: 68px;
+  }
+}
+@media (min-width: 1200px) {
+  body .container {
+    width: 1440px;
+    height: 548px;
+  }
+  body .container .description {
+    padding-top: 104px;
+    padding-left: 164px;
+    padding-right: 165px;
+    padding-bottom: 128px;
+    gap: 220px;
+  }
+  body .container .description .title {
+    font-size: 70px;
+    line-height: 70px;
+    width: 350px;
+    height: 140px;
+  }
+  body .container .description .street {
+    font-size: 36px;
+    line-height: 36px;
+  }
+  body .container .description .subtitle {
+    font-size: 22px;
+    line-height: 32px;
+  }
+}
+body .footer {
+  width: 100%;
+  height: 336px;
+  padding-top: 48px;
+  padding-left: 32px;
+  padding-bottom: 48px;
+  padding-right: 32px;
+  background-color: #D5966C;
+}
+body .footer .logo {
+  filter: invert(1);
+}
+body .footer .subtitle {
+  font-size: 16px;
+  line-height: 26px;
+  color: #151515;
+  font-weight: 300;
+  margin-top: 38px;
+  margin-bottom: 38px;
+}
+body .footer img {
+  padding-right: 20px;
+  filter: invert(1);
+}
+@media (min-width: 768px) {
+  body .footer {
+    padding-top: 56px;
+    padding-left: 39px;
+    padding-bottom: 56px;
+    padding-right: 39px;
+    width: 768px;
+    display: flex;
+    gap: 64px;
+    align-items: start;
+    gap: 64px;
+  }
+  body .footer .logo {
+    width: 110px;
+    height: 40px;
+  }
+  body .footer .subtitle {
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+  body .footer .icon {
+    display: flex;
+    gap: 20px;
+  }
+}
+@media (min-width: 1200px) {
+  body .footer {
+    padding-top: 80px;
+    padding-left: 165px;
+    padding-bottom: 80px;
+    padding-right: 165px;
+    width: 1440px;
+    gap: 140px;
+  }
+  body .footer .logo {
+    width: 159px;
+    height: 58px;
+  }
+  body .footer .subtitle {
+    margin-bottom: 0;
+    margin-top: 0;
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+body {
+  background-color: #F5F5F5;
+}
+
+h1 {
+  font-family: "Big Shoulders", sans-serif;
+}
+
+p {
+  font-family: "Outfit", sans-serif;
+}
+
+a {
+  font-family: "Big Shoulders", sans-serif;
+}
+
+/*# sourceMappingURL=app1.css.map */
